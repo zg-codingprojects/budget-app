@@ -8,4 +8,4 @@ Categories are objects that contain methods which take a value and a string desc
 
 ### Prerequisites
 
-This script runs using only the Python standard library and does not require any third-party packages to be installed."# budget-app" 
+This script runs using only the Python standard library and does not require any third-party packages to be installed.
