@@ -1,4 +1,4 @@
-# Budget App
+# budget-app
 
 This app allows you to deposit and withdraw into categories, and can also create a graph to represent spending percentages by category.
 
